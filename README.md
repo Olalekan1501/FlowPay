@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -10,6 +11,9 @@ Currently, two official plugins are available:
 ## React Compiler
 
 The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+
+# FlowPay
+💸 FlowPay – A simple, fast, and user-friendly payment dApp on Starknet. Send, receive, and track transactions with a clean interface powered by React + TailwindCSS.
 
 ## Expanding the ESLint configuration
 
